@@ -44,7 +44,7 @@ evidence behind them**, not on the amount of text or code quality.
 Each phase lasts ~2 weeks and is followed by a quiz. Phase 1 is worth 2.25 course points, graded out of 100.
 Time budget: **~8 hours per person**. If it takes longer, we tell the TAs (they asked for this data).
 
-**Deadline:** _extended — new date: ____________ (fill in when announced)_
+**Deadline:** extended — see the course page / Telegram group for the current date.
 Late policy: up to 24 h late = no penalty; after that, −1% per hour.
 **The pair-review deadline (Q4) is fixed and the late policy does NOT apply to it.**
 
@@ -97,8 +97,8 @@ next phase. The official description goes in `phase1/roles.md`.
 
 | Member | Name | GitHub | Phase 1 roles |
 |---|---|---|---|
-| A | _________ | _________ | **PM + Architect** |
-| B | _________ | _________ | **Analyst + QA** |
+| A | Amirhossein Nowrouzi | `Merosico` | **PM + Architect** |
+| B | Bardia Mandegar | `Bardia-Mandegar` | **Analyst + QA** |
 
 **Member A — PM + Architect**
 - PM: repo setup and access, `roles.md`, keeps `ai-log.md` and the predictions discipline,
@@ -132,6 +132,7 @@ team-02/
     ├── AGENTS.md
     ├── experiment.md
     ├── review-of-team-01.md
+    ├── response-to-team-01-review.md
     ├── ai-log.md
     └── predictions/
         ├── phase1-pre.md         ← committed FIRST, before any agent use
@@ -153,15 +154,16 @@ All deliverables go in `/phase1` (assignment rule). File names are exact — do 
 | `process.md` | 2b | 20 | A | — | (1) process flow diagram; (2) table: activity × performer (human/agent) × human approval gate; (3) **≥ 2** human gates, each with its exact position and the error it prevents; (4) Definition of Done as a tickable checklist. |
 | `AGENTS.md` | 2 | (part of Q2) | A | **1 page** | What the agent may do alone / what needs human approval / what is forbidden. **Reused and updated in later phases.** |
 | `experiment.md` | 3 | 15 | B | — | Table per run (A spec-first, B iterative): # misunderstandings, # rounds, closeness to expectation. **5-line** conclusion, with a note that it's one sample (no general claims). |
-| `review-of-team-01.md` | 4 | 10 | B | **1 page** | **1** strength + **2** specific risks of Team 01's process doc, **each risk citing a specific section** of their doc. Plus: whether we apply or reject Team 01's review of our doc, with the reason. |
+| `review-of-team-01.md` | 4 | 10 | B | **1 page** | **1** strength + **2** specific risks of Team 01's process doc, **each risk citing a specific section** of their doc. |
+| `response-to-team-01-review.md` | 4 | (part of Q4) | A | short | Team 01's review of our doc: we **apply** it (what changed, which commit) or **reject** it, **with the reason**. Kept separate so it doesn't use up the 1-page limit of our review. |
 | `ai-log.md` | 5 | 15 | A (both add rows) | **1 page** | Table: **Task \| Prediction \| Result \| Decision**. At least **one rejected agent output, with the reason**. |
 | `roles.md` | — | — | A | **2 pages** | Who has which two roles and what each role does this phase. |
 
 Q5 (15 pts) is graded from the files **and the git history**: prediction commits must come before the
 work they predict.
 
-**Page limits are hard:** text beyond the limit is not read. Working assumption: 1 page ≈ one A4 page
-of normal text (~400 words). Stay safely under.
+**Page limits are hard:** text beyond the limit is not read. **1 page = one A4 page** (normal font size,
+roughly 400 words of text). Stay safely under.
 
 ---
 
@@ -179,7 +181,7 @@ Do the steps in order unless marked as parallel. "Done when" = the check before 
 | 5 | Q2: `decision.md`, `process.md`, `AGENTS.md`. Commit a prediction file before each significant agent task | A | 4 | 3–4 h | Every item in §5 present; B (QA) has reviewed against the card |
 | 6 | Q3: the experiment — **can run in parallel with step 5** | B | 1 | 1.5–2 h | Table + 5-line conclusion; prediction committed before the runs |
 | 7 | Exchange process docs with Team 01; write `review-of-team-01.md` — **fixed deadline** | B | 5 | 1 h | 1 strength + 2 risks, each citing a section of their doc |
-| 8 | Respond to Team 01's review of our doc: apply it or reject it with a reason | A | Team 01's review | 0.5 h | Response recorded (see §11 for where) |
+| 8 | Respond to Team 01's review of our doc: apply it or reject it with a reason | A | Team 01's review | 0.5 h | `response-to-team-01-review.md` committed |
 | 9 | Final: complete `ai-log.md`, write `roles.md`, check page limits, check Persian, last read-through, upload the last commit's link to Daresafzar | A (B reviews) | all | 1 h | Link submitted; §10 fully ticked |
 
 **Experiment details (step 6):**
@@ -274,7 +276,7 @@ The critique and the decision must name these concepts explicitly:
 ## 10. Status board
 
 - [ ] 0 Repo created, access given, team registered in the sheet
-- [ ] 1a Member A prediction committed
+- [x] 1a Member A prediction committed
 - [ ] 1b Member B prediction committed
 - [ ] 2 `llm-proposal.md` (fresh chat, unchanged)
 - [ ] 3 `critique.md`
@@ -284,23 +286,22 @@ The critique and the decision must name these concepts explicitly:
 - [ ] 5c `AGENTS.md`
 - [ ] 6 `experiment.md`
 - [ ] 7 `review-of-team-01.md`
-- [ ] 8 Response to Team 01's review
+- [ ] 8 `response-to-team-01-review.md`
 - [ ] 9a `ai-log.md` complete (≥ 1 rejection)
-- [ ] 9b `roles.md`
+- [x] 9b `roles.md`
 - [ ] 9c Page limits + Persian checked
 - [ ] 9d Last commit link uploaded to Daresafzar
 
 ---
 
-## 11. Open questions for the TAs (ask in Telegram/email)
+## 11. Decisions on earlier open questions
 
-1. New deadline for Phase 1, and for the pair review with Team 01?
-2. Since we can't fork, we made `team-02` a **public** repo on Member A's account. Is that OK, or should it be private with staff added (which GitHub usernames)?
-3. Should `predictions/` be inside `/phase1` (we assumed yes) or at the repo root?
-4. Where should our response to Team 01's review of our doc go — in `review-of-team-01.md`, or a separate file?
-5. How is a "page" measured for the page limits?
-
----
+1. **Deadline:** extended; the current date is on the course page (Member A tracks it).
+2. **Public repo:** confirmed OK.
+3. **`predictions/` location:** inside `/phase1` (`phase1/predictions/`), because the assignment says all
+   deliverables go in `/phase1`. Later phases use `phaseN/predictions/`.
+4. **Response to Team 01's review:** `phase1/response-to-team-01-review.md`.
+5. **Page:** one A4 page.
 
 ## 12. Later phases
 
