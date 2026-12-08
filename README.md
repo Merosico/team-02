@@ -282,12 +282,12 @@ The critique and the decision must name these concepts explicitly:
 - [x] 3 `critique.md`
 - [x] 4 Process model chosen together (Incremental, tailored)
 - [x] 5a `decision.md`
-- [ ] 5b `process.md`
-- [ ] 5c `AGENTS.md`
+- [x] 5b `process.md`
+- [x] 5c `AGENTS.md`
 - [x] 6 `experiment.md`
 - [x] 7 `review-of-team-01.md`
 - [ ] 8 `response-to-team-01-review.md`
-- [ ] 9a `ai-log.md` complete (≥ 1 rejection)
+- [x] 9a `ai-log.md` complete (≥ 1 rejection)
 - [x] 9b `roles.md`
 - [ ] 9c Page limits + Persian checked
 - [ ] 9d Last commit link uploaded to Daresafzar
