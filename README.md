@@ -275,13 +275,13 @@ The critique and the decision must name these concepts explicitly:
 
 ## 10. Status board
 
-- [ ] 0 Repo created, access given, team registered in the sheet
+- [x] 0 Repo created, access given, team registered in the sheet (repo link: add at the end, see 9e)
 - [x] 1a Member A prediction committed
-- [ ] 1b Member B prediction committed
-- [ ] 2 `llm-proposal.md` (fresh chat, unchanged)
-- [ ] 3 `critique.md`
-- [ ] 4 Process model chosen together
-- [ ] 5a `decision.md`
+- [x] 1b Member B prediction committed
+- [x] 2 `llm-proposal.md` (fresh chat, unchanged)
+- [x] 3 `critique.md`
+- [x] 4 Process model chosen together (Incremental, tailored)
+- [x] 5a `decision.md`
 - [ ] 5b `process.md`
 - [ ] 5c `AGENTS.md`
 - [ ] 6 `experiment.md`
@@ -291,6 +291,7 @@ The critique and the decision must name these concepts explicitly:
 - [x] 9b `roles.md`
 - [ ] 9c Page limits + Persian checked
 - [ ] 9d Last commit link uploaded to Daresafzar
+- [ ] 9e Repo link added to the course Google Sheet
 
 ---
 
