@@ -284,8 +284,8 @@ The critique and the decision must name these concepts explicitly:
 - [x] 5a `decision.md`
 - [ ] 5b `process.md`
 - [ ] 5c `AGENTS.md`
-- [ ] 6 `experiment.md`
-- [ ] 7 `review-of-team-01.md`
+- [x] 6 `experiment.md`
+- [x] 7 `review-of-team-01.md`
 - [ ] 8 `response-to-team-01-review.md`
 - [ ] 9a `ai-log.md` complete (≥ 1 rejection)
 - [x] 9b `roles.md`
