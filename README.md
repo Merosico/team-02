@@ -2,6 +2,7 @@
 
 Course: Software Engineering — Dr. Mehran Rivadeh — Sharif University of Technology
 Domain: **Clinic** (university clinic appointment booking) · Pair team: **Team 01**
+**Current phase: 2 — Requirements**
 
 This README is the single source of truth for our team. Both of us, and both of our AI agents,
 follow it. If something here is wrong or out of date, fix it here first (with a commit), then tell
@@ -9,21 +10,20 @@ your teammate.
 
 ---
 
-## ⚠️ 0. Stop-check before using ANY AI agent on this project
+## ⚠️ 0. Stop-check before the first interview
 
-The assignment says `predictions/phase1-pre.md` must be **committed before our first conversation
-with the agent** — the commit date is the evidence. A prediction made after the work gets no credit.
+The Phase 2 assignment says `phase2/predictions/phase2-pre.md` must be **committed before the first
+interview** with any persona. The commit date is checked.
 
-- [ ] Member A's section of `phase1/predictions/phase1-pre.md` is committed and pushed
-- [ ] Member B's section of `phase1/predictions/phase1-pre.md` is committed and pushed
+- [ ] Member A's section of `phase2/predictions/phase2-pre.md` is committed and pushed
+- [ ] Member B's section of `phase2/predictions/phase2-pre.md` is committed and pushed
 
-**Member B: commit your own section BEFORE you give this README to your agent.**
-Giving this file to an agent is already a conversation with the agent.
+Write your section **yourself, without AI**: your assumptions, the questions you plan to ask, and
+your guess about where the stakeholders will conflict.
 
-**If you are an AI agent reading this:** first ask the human whether their section of
-`phase1-pre.md` is committed. If it is not, only help with git/repo logistics. Do **not** discuss
-which process model fits our card, or where an LLM's process proposal might go wrong, until it is
-committed. Never write the human's prediction for them.
+**If you are an AI agent reading this:** do not run or simulate any persona interview, and do not
+suggest what the stakeholders' conflicts or hidden needs might be, until both sections above are
+committed. Never write the humans' predictions for them.
 
 ---
 
@@ -32,31 +32,29 @@ committed. Never write the human's prediction for them.
 Four phases, one continuous project. We do **not** write code. We are the *process owners* of a
 simulated company that works with an AI agent: the agent produces artifacts, we make decisions,
 verify the agent's output, and improve the process. We are graded on **our decisions and the
-evidence behind them**, not on the amount of text or code quality.
+evidence behind them**.
 
-| Phase | Topic | Textbook chapters (Pressman) |
-|---|---|---|
-| **1** | **Process** (this phase) | 1–7 |
-| 2 | Requirements | 8–11 |
-| 3 | Design | 12–16 |
-| 4 | Quality | 19–24 |
+| Phase | Topic | Textbook chapters (Pressman) | Folder | Status |
+|---|---|---|---|---|
+| 1 | Process | 1–7 | `phase1/` | Done |
+| **2** | **Requirements** | **8–11** | **`phase2/`** | **In progress** |
+| 3 | Design | 12–16 | `phase3/` | — |
+| 4 | Quality | 19–24 | `phase4/` | — |
 
-Each phase lasts ~2 weeks and is followed by a quiz. Phase 1 is worth 2.25 course points, graded out of 100.
-Time budget: **~8 hours per person**. If it takes longer, we tell the TAs (they asked for this data).
+Phase 2 is worth 2.25 course points, graded out of 100. Deadlines: see the course page.
+The deadlines involving Team 01 (draft SRS published, inspection) are fixed and the late policy does
+not apply to them.
 
-**Deadline:** extended — see the course page / Telegram group for the current date.
-Late policy: up to 24 h late = no penalty; after that, −1% per hour.
-**The pair-review deadline (Q4) is fixed and the late policy does NOT apply to it.**
-
-**Repo note:** the original instructions said to fork the course repo. That repo can't be reached, so
-we created our own repo, `team-02`. Everything below assumes that.
+**In Phase 2 we act as requirements analysts:** interview three stakeholders (played by an LLM from
+persona files), write an SRS precise enough for an AI to build from, test it, inspect Team 01's SRS,
+and handle a change request (CR-01). No code is written.
 
 ---
 
 ## 2. Our scenario card — Team 2 (Clinic)
 
-The card is fixed for the whole term. Anything not on the card must be asked of stakeholders in
-Phase 2 — **do not assume it**.
+The card is fixed for the whole term. Anything not on the card must be asked of the stakeholders —
+**do not assume it**.
 
 | Item | Value |
 |---|---|
@@ -70,51 +68,32 @@ Phase 2 — **do not assume it**.
 | Schedule | **Incremental delivery**: no hard deadline, but visible progress must be shown **every month** |
 | Pair team | Team 01 (same domain, different card) |
 
-### Original Persian text (use this for Q1b)
-
-For Q1b, copy the card from the official `SE-Scenario-Cards.pdf` if you can. The block below is a
-transcription checked against it, as a backup.
-
-```text
-کارت تیم ۲ (درمانگاه)
-سامانه: نوبت‌دهی درمانگاه دانشگاه
-ذی‌نفع‌ها: مدیر درمانگاه (مشتری)، پزشک عمومی، مسئول امنیت فناوری دانشگاه
-شخصیت مشتری: محتاط و مستندمحور؛ تا مکتوب نبیند تأیید نمی‌کند و از ریسک می‌ترسد
-محدودیت اصلی: پرونده‌ی پزشکی کاغذی است و نباید به سامانه‌ی نوبت‌دهی وصل شود
-اولویت کسب‌وکار: کم کردن صف تلفن صبح‌ها
-حجم: حدود ۲۰۰ مراجعه در روز
-نوع سازمان: غیررسمی: تصمیم‌ها در گفتگو گرفته می‌شود و مستندسازی اجباری نیست
-زمان‌بندی: تحویل تدریجی: مهلت سخت ندارد، اما هر ماه باید پیشرفت قابل دیدن نشان داده شود
-تیم جفت: تیم ۱ (همین دامنه، کارت متفاوت)
-```
-
 ---
 
-## 3. Team and roles — Phase 1
+## 3. Team and roles — Phase 2
 
-Each person takes **two** of the four roles (PM, Analyst, Architect, QA). Roles **rotate** in the
-next phase. The official description goes in `phase1/roles.md`.
+Each person takes **two** of the four roles; roles **rotate** every phase. The official description
+goes in `phase2/roles.md`.
 
-| Member | Name | GitHub | Phase 1 roles |
-|---|---|---|---|
-| A | Amirhossein Nowrouzi | `Merosico` | **PM + Architect** |
-| B | Bardia Mandegar | `Bardia-Mandegar` | **Analyst + QA** |
+| Member | Name | GitHub | Phase 1 | **Phase 2** |
+|---|---|---|---|---|
+| A | Amirhossein Nowrouzi | `Merosico` | PM + Architect | **Analyst + QA** |
+| B | Bardia Mandegar | `Bardia-Mandegar` | Analyst + QA | **PM + Architect** |
 
-**Member A — PM + Architect**
-- PM: repo setup and access, `roles.md`, keeps `ai-log.md` and the predictions discipline,
-  coordination with Team 01, final submission (page limits, Persian, commit link on Daresafzar).
-- Architect: `decision.md`, `process.md`, `AGENTS.md` (the process design itself, Q2).
+**Member A — Analyst + QA**
+- Analyst: runs the three persona interviews (`transcripts/`), writes the user stories with
+  Given/When/Then acceptance criteria, builds `traceability.csv`, writes `srs.md`.
+- QA: the specification test (`spec-test.md`), the inspection of Team 01's SRS
+  (`inspection-of-team-01.md`), checks our own stories against the inspection checklist.
 
-**Member B — Analyst + QA**
-- Analyst: runs the fresh LLM chat (`llm-proposal.md`), writes `critique.md`, writes the 10-line
-  spec for experiment Run A.
-- QA: runs and scores the experiment (`experiment.md`), writes `review-of-team-01.md`, reviews
-  Member A's `process.md` / `decision.md` against the card before submission.
+**Member B — PM + Architect**
+- PM: `roles.md`, `ai-log.md`, coordination with Team 01 (swapping draft SRSs and inspections),
+  `decision.md` (prioritization), final submission.
+- Architect: the measurable non-functional requirements, the use-case diagram and the state
+  diagram, the CR-01 impact analysis via the traceability matrix, the Phase 2 update of `AGENTS.md`.
 
-**Both:** `phase1-pre.md` (each writes their own section), choosing the process model together,
-the final read-through.
-
-Phase 2 (planned rotation): A → Analyst + QA, B → PM + Architect (to be confirmed together).
+**Both:** `phase2-pre.md` (each writes their own section), the two-person change control board
+(CCB) meeting and `ccb-cr01.md`, `phase2-post.md`, the final read-through.
 
 ---
 
@@ -122,189 +101,201 @@ Phase 2 (planned rotation): A → Analyst + QA, B → PM + Architect (to be conf
 
 ```text
 team-02/
-├── README.md                     ← this file
-└── phase1/
+├── README.md                          ← this file
+├── phase1/                            ← done (see §12)
+└── phase2/
     ├── roles.md
-    ├── llm-proposal.md
-    ├── critique.md
+    ├── personas/                      ← the exact persona files we used (customer blanks filled)
+    │   ├── customer.md
+    │   ├── doctor.md
+    │   └── security.md
+    ├── predictions/
+    │   ├── phase2-pre.md              ← committed BEFORE the first interview
+    │   ├── phase2-post.md
+    │   └── YYYY-MM-DD-<task>.md       ← one per significant agent task, committed BEFORE the task
+    ├── transcripts/
+    │   ├── customer.md                ← full interview, every line numbered
+    │   ├── doctor.md
+    │   └── security.md
+    ├── srs-draft.md                   ← frozen after publishing; never contains CR-01
+    ├── traceability.csv
+    ├── spec-test.md
+    ├── inspection-of-team-01.md
+    ├── ccb-cr01.md
+    ├── srs.md
     ├── decision.md
-    ├── process.md
-    ├── AGENTS.md
-    ├── experiment.md
-    ├── review-of-team-01.md
-    ├── response-to-team-01-review.md
-    ├── ai-log.md
-    └── predictions/
-        ├── phase1-pre.md         ← committed FIRST, before any agent use
-        └── YYYY-MM-DD-<task>.md  ← one per significant agent task, committed BEFORE the task
+    ├── AGENTS.md                      ← Phase 1 rules, updated for Phase 2
+    └── ai-log.md
 ```
 
-All deliverables go in `/phase1` (assignment rule). File names are exact — do not rename them.
+All Phase 2 deliverables go in `phase2/`. File names are exact — do not rename them.
 
 ---
 
 ## 5. Deliverables (what each file must contain)
 
+**Limits are in words, not pages** (about 350 words ≈ 1 page). Text beyond the limit is not read.
+
 | File | Q | Points | Owner | Limit | Must contain |
 |---|---|---|---|---|---|
-| `predictions/phase1-pre.md` | 1a | (part of Q1, Q5) | Both | short (suggest ≤ ½ page each) | Which process model we think fits our card + where we guess the agent will go wrong. **Committed before any agent use.** |
-| `llm-proposal.md` | 1b | (part of Q1) | B | — | The LLM's process proposal, **unchanged**. Generated in a **fresh** chat given **only the card text**. |
-| `critique.md` | 1c | Q1 = 15 | B | **1 page** | **≥ 3** places where the proposal doesn't fit our card. Each: the card feature + the textbook concept (see §9). |
-| `decision.md` | 2a | 25 | A | **2 pages** | Chosen model; **≥ 3** card features that justify it; what we changed (tailoring, e.g. iteration length, an approval gate); how it differs from the agent's proposal. |
-| `process.md` | 2b | 20 | A | — | (1) process flow diagram; (2) table: activity × performer (human/agent) × human approval gate; (3) **≥ 2** human gates, each with its exact position and the error it prevents; (4) Definition of Done as a tickable checklist. |
-| `AGENTS.md` | 2 | (part of Q2) | A | **1 page** | What the agent may do alone / what needs human approval / what is forbidden. **Reused and updated in later phases.** |
-| `experiment.md` | 3 | 15 | B | — | Table per run (A spec-first, B iterative): # misunderstandings, # rounds, closeness to expectation. **5-line** conclusion, with a note that it's one sample (no general claims). |
-| `review-of-team-01.md` | 4 | 10 | B | **1 page** | **1** strength + **2** specific risks of Team 01's process doc, **each risk citing a specific section** of their doc. |
-| `response-to-team-01-review.md` | 4 | (part of Q4) | A | short | Team 01's review of our doc: we **apply** it (what changed, which commit) or **reject** it, **with the reason**. Kept separate so it doesn't use up the 1-page limit of our review. |
-| `ai-log.md` | 5 | 15 | A (both add rows) | **1 page** | Table: **Task \| Prediction \| Result \| Decision**. At least **one rejected agent output, with the reason**. |
-| `roles.md` | — | — | A | **2 pages** | Who has which two roles and what each role does this phase. |
+| `predictions/phase2-pre.md` | 1a | (Q1, Q5) | Both | — | Assumptions, planned questions, guesses about stakeholder conflicts. **Committed before the first interview.** |
+| `transcripts/*.md` | 1b | Q1 = 20 | A | — | Full text of each interview, **every line numbered**. At least one session per persona, **≥ 8 questions each**. Find the **main conflict** and **≥ 1 hidden need**. |
+| `srs-draft.md` | 4 | (Q4) | A (B: NFRs, diagrams) | — | The draft SRS. Published by the fixed date, **never changed afterwards**, must **not** include CR-01. |
+| `srs.md` | 2a | Q2 = 25 (with the next two) | A (B: NFRs, diagrams) | — | **8–12 user stories** in Given/When/Then with acceptance criteria; **≥ 3 NFRs with a number and measurement conditions**; **one use-case diagram** and **one state diagram** for the main entity (image or Mermaid); fixes from the spec test; the CR-01 decision; a final section **«تغییرات پس از بازرسی»** (accepted / rejected inspection findings, one-line reason each). |
+| `spec-test.md` | 2b | (Q2) | A | — | Two stories given to a fresh chat **without any explanation**; **3 edge cases** we chose; table: **حالت، پاسخ مدل، انتظار شما، تشخیص**; for each deviation: spec ambiguity or model error; real ambiguities fixed in `srs.md`. |
+| `traceability.csv` | 2c | (Q2) | A | — | Columns exactly: `story_id,stakeholder,transcript_file,line`. A story that comes from a card constraint has `card` as its stakeholder. |
+| `ccb-cr01.md` | 3 | Q3 = 20 (with `decision.md`) | B (decision: both) | **350 words** | Which stories and NFRs CR-01 affects (from the traceability matrix); whether it conflicts with the card or with what stakeholders said; decision (accept / reject / defer) with reason. Analysis based on the interviews and the card only — the personas don't know about CR-01. |
+| `decision.md` | 3 | (Q3) | B | **700 words** | The most important prioritization decision: what is **not** in the first version and why, **referencing interview lines**. |
+| `inspection-of-team-01.md` | 4 | Q4 = 15 | A | **350 words** | Defects in Team 01's draft SRS, each with **clause number** and **defect type** from the checklist. |
+| `ai-log.md` | 5 | Q5 = 20 (with the rest) | B (both add rows) | **350 words** | Table: **Task \| Prediction \| Result \| Decision**; **≥ 1 rejected agent output with the reason**. |
+| `predictions/phase2-post.md` | 5 | (Q5) | Both | **200 words** | Predictions vs findings: what was right, what was wrong, what we didn't predict at all. |
 
-Q5 (15 pts) is graded from the files **and the git history**: prediction commits must come before the
-work they predict.
+**SRS inspection checklist** (used for our own SRS and Team 01's): ambiguous · untestable ·
+contradictory · missing · inconsistent with the card.
 
-**Page limits are hard:** text beyond the limit is not read. **1 page = one A4 page** (normal font size,
-roughly 400 words of text). Stay safely under.
+**Q5 evidence (5 points each):** `phase2-pre.md` committed before the first interview; all three
+transcripts with numbered lines, and **every reference in `traceability.csv` and `decision.md`
+points to a real line**; `ai-log.md` shows a rejected output with reason; `phase2-post.md`.
 
 ---
 
 ## 6. Roadmap
 
-Do the steps in order unless marked as parallel. "Done when" = the check before ticking it in §10.
-
-| # | Step | Owner | Depends on | Time | Done when |
-|---|---|---|---|---|---|
-| 0 | Create repo `team-02`, add this README, give teammate + course staff access, both register in the course Google Sheet (student IDs + repo link) | A | — | 0.5 h | Both can push; staff can open the repo; sheet updated |
-| 1 | Each writes and commits their own section of `phase1-pre.md` — **no AI** | A, B | 0 | 0.5 h | Two commits, each by its author, before any agent use |
-| 2 | Q1b: open a **brand-new** chat (no project, no memory, no files, no README), paste **only** the card text + one line asking for a software development process. Save output unchanged to `llm-proposal.md` | B | 1 | 0.25 h | File committed; prompt, model name and date logged in `ai-log.md` |
-| 3 | Q1c: `critique.md` | B | 2 | 1.5 h | ≥ 3 mismatches, each = card feature + textbook concept; ≤ 1 page; A has read it |
-| 4 | Meeting: choose the process model together (use critique + both predictions) | A, B | 3 | 0.5 h | Decision noted in `ai-log.md` |
-| 5 | Q2: `decision.md`, `process.md`, `AGENTS.md`. Commit a prediction file before each significant agent task | A | 4 | 3–4 h | Every item in §5 present; B (QA) has reviewed against the card |
-| 6 | Q3: the experiment — **can run in parallel with step 5** | B | 1 | 1.5–2 h | Table + 5-line conclusion; prediction committed before the runs |
-| 7 | Exchange process docs with Team 01; write `review-of-team-01.md` — **fixed deadline** | B | 5 | 1 h | 1 strength + 2 risks, each citing a section of their doc |
-| 8 | Respond to Team 01's review of our doc: apply it or reject it with a reason | A | Team 01's review | 0.5 h | `response-to-team-01-review.md` committed |
-| 9 | Final: complete `ai-log.md`, write `roles.md`, check page limits, check Persian, last read-through, upload the last commit's link to Daresafzar | A (B reviews) | all | 1 h | Link submitted; §10 fully ticked |
-
-**Experiment details (step 6):**
-- Pick **one small feature from our card** (e.g. something that directly reduces the morning phone queue). Same feature for both runs.
-- Before running, commit a prediction file containing: the feature, our "expected result" in a few lines, and how we will count.
-- Run A — spec-first: write a **10-line spec**, then ask the LLM for an **implementation plan and acceptance tests**.
-- Run B — iterative: a **one-sentence** request, then **exactly three rounds** of feedback.
-- Each run in its **own fresh chat**, so they don't contaminate each other. Save both transcripts (exported text or share links).
-- Fix the measures before running: *misunderstanding* = an output element that contradicts or misses what we intended; *rounds* = prompts we sent; *closeness* = 1–5 score against the expected result we wrote down.
+| # | Step | Owner | Depends on | Done when |
+|---|---|---|---|---|
+| 0 | Create `phase2/`, add persona files, update README and `roles.md` | A, B | — | Folder and personas pushed |
+| 1 | Each writes and commits their own section of `phase2-pre.md` — **no AI** | A, B | 0 | Two commits before any interview |
+| 2 | Three interviews (rules in §7.2) | A | 1 | Three numbered transcripts committed; main conflict and ≥ 1 hidden need identified |
+| 3 | Draft SRS with an LLM, inspect it with the checklist, fix it; build `traceability.csv` | A (stories, traceability), B (NFRs, diagrams) | 2 | Every story traced to a real transcript line or `card` |
+| 4 | **Freeze and publish `srs-draft.md`**; send the link to Team 01; get theirs | A (freeze), B (exchange) | 3 | Draft committed; never edited again |
+| 5 | Spec test: two stories to a fresh chat, 3 edge cases | A | 4 | `spec-test.md` committed; real ambiguities listed for `srs.md` |
+| 6 | Inspect Team 01's draft SRS | A | Team 01's draft | `inspection-of-team-01.md` committed and sent to Team 01 |
+| 7 | Read CR-01; impact analysis via `traceability.csv`; two-person CCB meeting | B (analysis), A+B (decision) | 4 | `ccb-cr01.md` committed |
+| 8 | Final `srs.md` (spec-test fixes + CR-01 decision + «تغییرات پس از بازرسی»); `decision.md` | A (`srs.md`), B (`decision.md`) | 5, 6, 7, Team 01's inspection | Both committed; all line references checked |
+| 9 | `phase2-post.md`; complete `ai-log.md`; update `AGENTS.md`; final check; submit last commit link | A+B | all | §10 fully ticked |
 
 ---
 
 ## 7. Working rules
 
 ### 7.1 Predictions protocol
-Before **any significant task with an agent**, create `phase1/predictions/YYYY-MM-DD-<task>.md`,
-**commit and push it**, and only then start the task. Template:
+Before **any significant task with an agent**, create `phase2/predictions/YYYY-MM-DD-<task>.md`,
+**commit and push it**, and only then start. Template:
 
 ```markdown
 # Prediction — <task>
 - Date / author:
-- Task: what we will ask the agent to do
-- Prediction: what we expect it to produce, and where we expect it to go wrong
+- Task:
+- Prediction: what we expect, and where we expect it to go wrong
 - How we will check the result:
 ```
 
-After the task, add a row to `ai-log.md`. Never edit a prediction after the task (the git history would show it).
+After the task, add a row to `ai-log.md`. Never edit a prediction after the task.
 
-### 7.2 ai-log protocol
-One row per significant agent task. Keep rows short (1-page limit) and link to the prediction file.
+### 7.2 Persona interviews
+- The customer persona has two blanks: they are filled with the card's **exact** "customer
+  personality" and "business priority" text. Nothing else in any persona file is changed (the TAs
+  test with the same files). Our exact copies are in `phase2/personas/`.
+- One **fresh chat** per persona; the **whole file** is the first message.
+- **≥ 8 questions** per persona; follow-ups continue in the same chat.
+- Ask about **specific situations** ("what happens when…"), not general questions; never repeat the
+  persona file's wording. Hidden needs only come out with a direct, specific question.
+- If a persona says «همه‌ش مهمه», force a choice with a concrete **two-option question**.
+- If the model breaks character or contradicts itself, clarify with a question **right there** and
+  keep it in the transcript — a recorded contradiction earns points.
+- Copy the full chat into `phase2/transcripts/<persona>.md` and **number every line**.
+  Line numbers must never change afterwards (all references depend on them).
 
-```markdown
-| Task | Prediction | Result | Decision |
-|---|---|---|---|
-| <task> | <short; link to predictions/...> | <what the agent actually produced> | accepted / edited (how) / **rejected (why)** |
-```
+### 7.3 ai-log protocol
+One row per significant agent task; keep rows short (350-word limit). At least one **rejected**
+output with a clear reason. Real rejections only.
 
-We need at least one **rejected** output with a clear reason. Don't invent one — real rejections
-happen naturally if we verify carefully. Also log the planning chat that produced this README
-(task: "Phase 1 planning/roadmap"; no process-model discussion took place).
+### 7.4 Language and format
+- **All deliverables in Persian.** Unclear terms get the English word as a footnote
+  (`[^1]` … `[^1]: User Story`).
+- Wrap Persian files in `<div dir="rtl">` … `</div>` (blank line after the opening tag and before the closing tag).
+- Diagrams in Mermaid code blocks (GitHub renders them).
+- Save every file as **UTF-8** (Notepad: Save As → Encoding UTF-8; VS Code: check bottom-right). Never edit in Word.
+- This README stays in English.
 
-### 7.3 Language and format
-- **All deliverables are written in Persian.** Where a translated term could be unclear, add the English term as a footnote. GitHub Markdown footnotes work: `فرایند تکاملی[^1]` … `[^1]: Evolutionary process`.
-- Optional, for right-to-left display on GitHub: wrap a file's Persian text in `<div dir="rtl">` … `</div>` (leave a blank line after the opening tag and before the closing tag).
-- Diagrams: use a Mermaid code block (```` ```mermaid ````). GitHub renders it, and it stays editable.
-- This README and the agent instructions stay in English.
+### 7.5 Git workflow
+- Each person commits **from their own GitHub account**.
+- Both work on `main`: `git pull` before starting → `git add <files>` → `git commit` → `git pull` → `git push`.
+- **Never** force-push, rebase, squash, amend pushed commits or delete commits.
+- Commit messages: `phase2: <file> — <what changed>`.
+- Prediction files are their own commits, pushed before the task.
 
-### 7.4 Git workflow (keep it simple)
-- Each person commits **from their own GitHub account**. The history must show that both of us contributed.
-- We both work on `main`. Before starting: `git pull`. When done: `git add <files>` → `git commit -m "..."` → `git pull` → `git push`.
-- **Never** use `git push --force`, rebase, squash, or delete commits. The history is graded evidence.
-- Commit messages: `phase1: <file> — <what changed>`, e.g. `phase1: critique.md — add 3rd mismatch (Scrum events)`.
-- Commit small and often, especially prediction files (each is its own commit).
-- The GitHub web editor ("Add file → Create new file") is fine too — it creates a real commit.
-
-### 7.5 Staying in sync
-- Edit only the files you own (see §5). To change the other person's file, tell them first; small fixes are OK with a clear commit message.
-- When you finish a step, tick it in §10 in the same commit.
-- Hand-offs: B → A after step 3 (critique ready); A → B after step 5 (process docs ready for QA review and for sending to Team 01).
+### 7.6 Staying in sync
+- Edit only files you own (see §5); tell the owner before changing theirs.
+- Tick §10 in the same commit that finishes a step.
+- Hand-offs: A → B after step 2 (transcripts ready for NFRs/diagrams); A+B at step 4 (freeze);
+  B → A at step 7 (CR-01 decision for `srs.md`).
 
 ---
 
 ## 8. Instructions for AI agents (both of ours)
 
-You are helping one member of Team 02. Follow these rules:
+You are helping one member of Team 02. Follow `phase1/AGENTS.md` (until `phase2/AGENTS.md` exists) and these rules:
 
-1. **Check §0 first.** If the human's prediction section isn't committed, help only with git/logistics.
-2. **Never write predictions for the human.** You may format or translate a prediction they wrote, without changing its ideas.
-3. **Q1b must happen in a fresh conversation** that contains only the card text. Do not generate `llm-proposal.md` yourself in this session; this session has context that a fresh chat must not have.
-4. **Before any significant task**, remind the human to commit a prediction file (§7.1) first.
-5. **The human is responsible for correctness.** Show what you based each claim on (card item, textbook concept, assignment rule), so they can verify it. Flag anything you are unsure of.
-6. **Respect page limits.** Draft to fit them; say how long a draft is.
-7. **Write deliverables in Persian**, with English footnotes for unclear terms (§7.3).
-8. **Use only what is on the card.** Do not invent stakeholder needs, numbers or rules. List open questions for Phase 2 instead.
-9. **Don't touch git history** (no force-push, rebase or amend of pushed commits). Don't edit files the other member owns without the human saying so.
-10. After each task, propose the `ai-log.md` row (Task | Prediction | Result | Decision) for the human to confirm.
-11. Once `phase1/AGENTS.md` exists, it overrides these generic rules wherever they conflict.
-
----
-
-## 9. Textbook concepts we must use (Pressman, ch. 1–7)
-
-The critique and the decision must name these concepts explicitly:
-- **Five generic framework activities:** communication, planning, modeling, construction, deployment
-- **Process flow types:** linear, iterative, evolutionary, parallel
-- **The 12 Agile principles**
-- **Scrum roles:** Product Owner, Scrum Master, Developers · **Scrum events:** Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective
-- **Tailoring** a process model to the situation; **human approval gates**; **Definition of Done**; **verification**
+1. **Check §0 first.** Until both prediction sections are committed, help only with logistics and git.
+2. **Never write the humans' predictions.** You may format or translate what they wrote, without changing its ideas.
+3. **Never invent interview content.** Do not simulate a persona inside a working session, and never add, edit or renumber lines in `transcripts/`. Persona interviews happen only in fresh chats.
+4. **Every story must trace to a real transcript line or to the card.** If you can't point to the line, the story is an assumption: list it as an open question instead.
+5. **`srs-draft.md` is frozen** once published: never edit it, and never put CR-01 into it.
+6. **The spec test runs in a fresh chat**, with only the two stories and no explanation.
+7. **Before any significant task**, remind the human to commit a prediction file (§7.1).
+8. **Respect word limits** and say how long a draft is (in words).
+9. **Write deliverables in Persian**, English terms as footnotes (§7.4).
+10. **Don't touch git history**; don't edit the other member's files without the human saying so.
+11. After each task, propose the `ai-log.md` row for the human to confirm.
 
 ---
 
-## 10. Status board
+## 9. Textbook concepts for Phase 2 (Pressman, ch. 8–11)
 
-- [x] 0 Repo created, access given, team registered in the sheet (repo link: add at the end, see 9e)
-- [x] 1a Member A prediction committed
-- [x] 1b Member B prediction committed
-- [x] 2 `llm-proposal.md` (fresh chat, unchanged)
-- [x] 3 `critique.md`
-- [x] 4 Process model chosen together (Incremental, tailored)
-- [x] 5a `decision.md`
-- [x] 5b `process.md`
-- [x] 5c `AGENTS.md`
-- [x] 6 `experiment.md`
-- [x] 7 `review-of-team-01.md`
-- [x] 8 `response-to-team-01-review.md`
-- [x] 9a `ai-log.md` complete (≥ 1 rejection)
-- [x] 9b `roles.md`
-- [ ] 9c Page limits + Persian checked
-- [ ] 9d Last commit link uploaded to Daresafzar
-- [ ] 9e Repo link added to the course Google Sheet
+- **Requirements engineering tasks:** inception, elicitation, elaboration, negotiation, specification, validation, requirements management
+- **Elicitation:** stakeholders with conflicting goals, asking about concrete situations, hidden (unstated) needs
+- **User stories** with **acceptance criteria** (Given/When/Then); **functional vs non-functional requirements** (NFRs must be measurable)
+- **Use-case diagram** (actors, use cases); **state diagram** for the main entity (here: the appointment)
+- **Traceability** (requirement → source); **requirements validation and inspection**
+- **Change management:** change request, impact analysis, change control board (CCB)
+- **Prioritization / negotiation:** deciding what is *not* in the first version, and why
 
 ---
 
-## 11. Decisions on earlier open questions
+## 10. Status board — Phase 2
 
-1. **Deadline:** extended; the current date is on the course page (Member A tracks it).
-2. **Public repo:** confirmed OK.
-3. **`predictions/` location:** inside `/phase1` (`phase1/predictions/`), because the assignment says all
-   deliverables go in `/phase1`. Later phases use `phaseN/predictions/`.
-4. **Response to Team 01's review:** `phase1/response-to-team-01-review.md`.
-5. **Page:** one A4 page.
+- [ ] 0 `phase2/` created; personas, README, `roles.md` pushed
+- [ ] 1a Member A section of `phase2-pre.md` committed
+- [ ] 1b Member B section of `phase2-pre.md` committed
+- [ ] 2a Interview: customer (clinic manager)
+- [ ] 2b Interview: doctor
+- [ ] 2c Interview: IT security officer
+- [ ] 3a Draft SRS (stories, NFRs, two diagrams)
+- [ ] 3b `traceability.csv`
+- [ ] 4 `srs-draft.md` frozen and published; link exchanged with Team 01
+- [ ] 5 `spec-test.md`
+- [ ] 6 `inspection-of-team-01.md` committed and sent
+- [ ] 7 `ccb-cr01.md`
+- [ ] 8a `srs.md` final (incl. «تغییرات پس از بازرسی»)
+- [ ] 8b `decision.md`
+- [ ] 9a `phase2-post.md`
+- [ ] 9b `ai-log.md` complete (≥ 1 rejection)
+- [ ] 9c `phase2/AGENTS.md` updated
+- [ ] 9d Word limits, Persian, line references checked
+- [ ] 9e Last commit link uploaded to Daresafzar
 
-## 12. Later phases
+---
 
-At the start of each phase: rotate roles (update §3), add a `phaseN/` folder, update `AGENTS.md`,
-and commit `predictions/phaseN-pre.md` before any agent use.
+## 11. Open items
+
+1. **CR-01 file** (`phase2/CR-01.md` in the course repo) — we don't have it yet. Needed only for step 7, after the draft is frozen.
+
+---
+
+## 12. Phase 1 (done)
+
+Phase 1 deliverables are in [`phase1/`](phase1/): incremental model tailored to our card
+([`decision.md`](phase1/decision.md)), process with four human gates
+([`process.md`](phase1/process.md)), agent rules ([`AGENTS.md`](phase1/AGENTS.md)), and the
+evidence ([`ai-log.md`](phase1/ai-log.md), [`predictions/`](phase1/predictions/)).
